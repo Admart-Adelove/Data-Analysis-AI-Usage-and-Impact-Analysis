@@ -127,5 +127,5 @@ Data Analyst | Power BI | Excel | SQL
 <img width="379" height="406" alt="my face" src="https://github.com/user-attachments/assets/0488d2e6-15f6-4404-80c2-00f23d6346f1" />
 
 [LinkedIn](https://linkedin.com/in/abdulmateen-adekunle-adebayo-6b631a367)
-[Email](abdulmateenadekunle3@gmail.com)
-[Contact No](+2349035464954/+2349070105576)
+- **Email:** [abdulmateenadekunle3@gmail.com](mailto:abdulmateenadekunle3@gmail.com)
+- **Phone:** [+2349035464954](tel:+2349035464954)
